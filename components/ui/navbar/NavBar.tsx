@@ -88,11 +88,13 @@ export default function NavBar() {
                             <li>
                                 <Button href="#whatwedo">What we do</Button>
                             </li>
+                            
                             <li>
-                                <Button href="#scrollBanner">MultiagentAI</Button>
+                                <Button href="#neuralhub">NeuralHub</Button>
+
                             </li>
                             <li>
-                                <Button href="#whatwedo">NeuralHub</Button>
+                                <Button href="#scrollBanner">MultiagentAI</Button>
                             </li>
                         </ul>
                     </div>

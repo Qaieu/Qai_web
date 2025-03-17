@@ -16,6 +16,7 @@ export default function TypingText({ children,hoverTyping }: Props) {
     useEffect(() => {
         if(!textRef.current) return
         textRef.current.textContent = '';
+        
         const tl = gsap.timeline({
             paused:true
         })

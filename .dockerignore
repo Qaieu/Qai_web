@@ -1,0 +1,22 @@
+# Node modules
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Git files
+.git
+.gitignore
+
+# Pliki tymczasowe systemu
+.DS_Store
+
+# Pliki konfiguracyjne edytorów
+.vscode
+.idea
+
+# Pliki builda (jeśli nie są potrzebne)
+dist
+build
+
+# Inne, które nie są wymagane do budowy obrazu
+.env

@@ -86,8 +86,8 @@ export const BackgroundGradientAnimation_text = ({
 
     return (
         <Text  >
-
-            <div style={localStyle}
+            
+            <div id="neuralhub" style={localStyle}
                 className={cn(
                     "h-screen w-screen absolute overflow-hidden top-0 left-0",
                     containerClassName
