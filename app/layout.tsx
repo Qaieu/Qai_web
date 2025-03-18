@@ -23,6 +23,7 @@ export default function RootLayout({
 
   return (
     <html lang="en">
+      <meta name="google-site-verification" content="FGF2hcC9wgnCS4ziNfPB2cmseKTzgkPysAwNI-dzrf8" />
       <body
         className={`${righteous.variable} antialiased`}
       >

@@ -3,7 +3,6 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/all";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import Dots from "./Dots";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -106,26 +105,20 @@ export default function ScrollPinned() {
         return () => ctx.revert()
     }, [])
 
-    function scrollToSlide(index: number) {
-        const slideElements = document.getElementById(`${index}`);
-        if (slideElements) {
-            slideElements.scrollIntoView({ behavior: 'smooth' });
-            setActive(index);
-        }
-    }
+
 
 
 
     return (
-        <section id="scrollPinned" ref={galleryRef} className="min-h-screen -mt-[85vh]  ">
-            <div className="gallery hidden md:flex ">
+        <section id="scrollPinned" ref={galleryRef} className="min-h-screen -mt-[85vh]   ">
+            <div className="gallery hidden md:flex mb-20 ">
                 {/* Left scrolling section */}
-                <div className="left w-1/2 ml-auto">
+                <div className="left w-1/2 ml-auto ">
                     {slides.map((slide, index) => (
                         <div
                             key={index}
                             id={`${index}`}
-                            className="photo-container h-screen flex items-center justify-end "
+                            className="photo-container h-[65vh] flex  items-center justify-end  "
                         >
                             <div className="relative overflow-hidden rounded-lg w-[700px] h-[500px] ">
                                 <Image
@@ -142,12 +135,12 @@ export default function ScrollPinned() {
                 </div>
 
                 {/* Right pinned section */}
-                <div className="rightblock w-1/2 h-screen sticky top-0">
-                    <div className="h-full relative flex items-center justify-start p-8">
+                <div className="rightblock w-1/2 h-full  sticky top-36 ">
+                    <div className="h-[65vh] relative flex items-center justify-start p-8">
                         {slides.map((slide, index) => (
                             <div
                                 key={index}
-                                className={`content-block absolute max-w-2xl space-y-6`}
+                                className={`content-block  absolute max-w-2xl space-y-6`}
                             >
                                 <h2 className="text-4xl font-bold text-white">{slide.title}</h2>
                                 <p className="text-lg quicksand whitespace-pre-line">{slide.description}</p>
