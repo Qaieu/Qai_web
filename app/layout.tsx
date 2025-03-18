@@ -1,7 +1,10 @@
+import Footer from "@/components/section/Footer/Footer";
+import NavBar from "@/components/ui/navbar/NavBar";
+import { GoogleAnalytics } from '@next/third-parties/google';
 import type { Metadata } from "next";
 import { Righteous } from "next/font/google";
-import { GoogleAnalytics } from '@next/third-parties/google'
 import "./globals.css";
+import { MenuProvider } from "@/context/MenuContext";
 
 const righteous = Righteous({
   variable: "--font-formula",
@@ -27,7 +30,11 @@ export default function RootLayout({
       <body
         className={`${righteous.variable} antialiased`}
       >
-        {children}
+        <MenuProvider>
+          <NavBar />
+          {children}
+          <Footer />
+        </MenuProvider>
       </body>
       <GoogleAnalytics gaId="GTM-KN4ZDTBK" />
     </html>

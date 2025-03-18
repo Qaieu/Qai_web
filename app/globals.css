@@ -201,6 +201,11 @@ p, .quicksand{
   pointer-events: none;
 }
 
+ol {
+  list-style-type: number;
+  margin-left: 2rem; 
+}
+
 
 
 

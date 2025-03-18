@@ -1,4 +1,3 @@
-import { Mail, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -12,14 +11,15 @@ export default function Footer() {
                             <Link href={"/"}>
                                 <Image className="hover:scale-105 transition-all duration-300" src="/assets/img/logo4.svg" alt="logo" width={120} height={120} />
                             </Link>
-                            <div className="space-y-4">
+                            <div className="space-y-2 flex flex-col">
                                 <Link href={"tel:+48799220330"} className="flex gap-2">
-                                   
-                                    <p>tel: +48 799 220 330</p>
+                                    <p>Tel: +48 799 220 330</p>
                                 </Link>
-                                <Link href={"mailto:qai.eus"} className="flex gap-2">
-                                   
-                                    <p>E-mail: qai.eus</p>
+                                <Link href={"mailto:hello@qai.eus"} className="flex gap-2">
+                                    <p>E-mail: hello@qai.eus</p>
+                                </Link>
+                                <Link href={"/privacypolicy"}>
+                                    <p className="text-neutral-500">privacy policy</p>
                                 </Link>
                             </div>
                         </div>
