@@ -1,7 +1,14 @@
 
-FROM node:20-alpine AS builder
+FROM rockylinux/rockylinux:9-ubi-init AS builder
 WORKDIR /app
 
+RUN dnf -y update && \
+    dnf -y install dnf-plugins-core && \
+    dnf -y module enable nodejs:18 && \
+    dnf -y install nodejs npm && \
+    dnf clean all
+
+WORKDIR /app
 
 COPY package*.json ./
 RUN npm install
@@ -10,11 +17,17 @@ RUN npm install
 COPY . .
 RUN npm run build
 
-FROM node:20-alpine
+FROM rockylinux/rockylinux:9-ubi-init  AS runner
 
-RUN addgroup -g 1001 nodegroup && \
-    adduser -D -h /home/nodeuser -G nodegroup -u 1001 nodeuser
+RUN dnf -y update && \
+    dnf -y install dnf-plugins-core && \
+    dnf -y module enable nodejs:18 && \
+    dnf -y install nodejs && \
+    dnf clean all
 
+RUN groupadd -g 1001 nodegroup && \
+    useradd -m -g nodegroup -u 1001 nodeuser
+    
 WORKDIR /app
 
 ENV HOME=/home/nodeuser
@@ -27,7 +40,8 @@ COPY --from=builder /app/.next ./.next
 COPY --from=builder /app/public ./public
 COPY --from=builder /app/next.config.ts ./
 
-RUN chown -R nodeuser:nodegroup /app
+RUN mkdir -p /home/nodeuser/.npm /home/nodeuser/.cache && \
+    chown -R nodeuser:nodegroup /app /home/nodeuser/.npm /home/nodeuser/.cache
 
 USER nodeuser
 

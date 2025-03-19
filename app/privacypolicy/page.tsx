@@ -5,137 +5,136 @@ export default function page() {
         <h1 className="text-5xl ">privacy policy</h1>
       </div>
       <div className="flex flex-col gap-10 pb-20">
-        <h2>I.	Informacje ogólne</h2>
+      <h2>I. General Information</h2>
         <ol>
           <li>
-            Operatorem serwisu <a href="https://qai.eu">https://qai.eu</a> jest qAi Prosta Spółka Akcyjna z siedzibą przy ul. Żurawia 71,
-            15-540 Białystok, KRS: 0001067239, NIP: 9662184593, REGON: 52683914900000, z którym można się skontaktować pod adresem
-            e-mail: <a href="mailto:hello@qai.eu">hello@qai.eu</a> lub numerem telefonu: +48 799 220 330 (dalej jako: „Operator serwisu”).
+            The operator of the <a href="https://qai.eu">https://qai.eu</a> website is qAi Simple Joint-Stock Company, 
+            with its registered office at ul. Żurawia 71, 15-540 Białystok, entered into the Register of Entrepreneurs 
+            under KRS no. 0001067239, NIP: 9662184593, REGON: 52683914900000. You can contact the company by email at: 
+            <a href="mailto:hello@qai.eu">hello@qai.eu</a> or by phone at +48 799 220 330 (hereinafter referred to as “Service Operator”).
           </li>
           <li>
-            Serwis realizuje funkcje pozyskiwania informacji o użytkownikach i ich aktywności na następujące sposoby:
+            The Service obtains information about users and their activities in the following ways:
             <ul>
-              <li>poprzez zapisywanie informacji podawanych przez użytkowników serwisu dobrowolnie w udostępnianych w serwisie formularzach,</li>
-              <li>poprzez wykorzystywanie zapisywanych w urządzeniach końcowych plików cookies.</li>
+              <li>by saving the information voluntarily provided by users in forms made available within the Service,</li>
+              <li>by using cookies stored on end-user devices.</li>
             </ul>
           </li>
         </ol>
 
-        <h2>II. Informacje pozyskiwane w formularzach</h2>
+        <h2>II. Information Collected in Forms</h2>
         <ol>
-          <li>Serwis zbiera informacje podawane dobrowolnie przez użytkownika.</li>
-          <li>Poza informacjami, o których mowa w ust. 1, serwis zapisuje informacje o parametrach połączenia:
-            oznaczenie czasu połączenia oraz adres IP użytkownika.
+          <li>The Service collects information voluntarily provided by the user.</li>
+          <li>
+            In addition to the information referred to in item 1, the Service stores information about the connection parameters:
+            the timestamp of the connection and the user’s IP address.
           </li>
           <li>
-            W formularzu kontaktowym użytkownik serwisu dobrowolnie podaje dane kontaktowe – adres e-mail lub numer telefonu.
-            Podanie tych danych jest rozumiane jako wyraźne działanie potwierdzające wyrażenie zgody (w rozumieniu art. 4 pkt 11
-            Rozporządzenia Parlamentu Europejskiego i Rady [UE] 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w
-            związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE
-            – tzw. RODO) na ich przetwarzanie przez Operatora serwisu celem nawiązania kontaktu i udzielenia odpowiedzi na zadane pytania.
+            In the contact form, the user voluntarily provides contact details – an email address or a phone number. 
+            Providing this information is understood as a clear action confirming consent (within the meaning of Article 4(11) 
+            of Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of 
+            natural persons with regard to the processing of personal data and on the free movement of such data, and repealing 
+            Directive 95/46/EC – known as GDPR) to its processing by the Service Operator for the purpose of establishing contact 
+            and providing answers to any questions asked.
           </li>
         </ol>
 
-        <h2>III. Informacje o plikach cookies</h2>
-        <p>Serwis korzysta z plików cookies.</p>
+        <h2>III. Cookie Information</h2>
+        <p>The Service uses cookies.</p>
         <p>
-          Pliki cookies to niewielkie pliki tekstowe zapisywane na urządzeniu użytkownika podczas korzystania z naszej strony.
-          Umożliwiają one m.in. poprawne funkcjonowanie serwisu, personalizację treści, analizę ruchu na stronie oraz utrzymanie
-          sesji użytkownika.
+          Cookies are small text files saved on the user’s device when using our website. They enable, among other things, 
+          the proper functioning of the Service, personalization of content, analysis of website traffic, and the maintenance 
+          of user sessions.
         </p>
-        <p><strong>Sposób wykorzystywania oraz rodzaje stosowanych plików cookies:</strong></p>
+        <p><strong>How cookies are used and the types of cookies employed:</strong></p>
         <ul className="space-y-2">
           <li>
-            <strong>- Cookies niezbędne:</strong> Umożliwiają podstawowe funkcje serwisu, takie jak logowanie,
-            nawigacja czy dostęp do zabezpieczonych obszarów witryny. Są one niezbędne do prawidłowego działania strony.
+            <strong>- Essential cookies:</strong> Enable basic functions of the Service, such as logging in, 
+            navigation, or accessing secure areas of the site. They are necessary for the proper functioning of the site.
           </li>
           <li>
-            <strong>- Cookies analityczne:</strong> Za ich pomocą zbieramy anonimowe informacje o sposobie
-            korzystania z serwisu, co pozwala na ulepszanie jego działania oraz optymalizację zawartości.
-            W naszej witrynie wykorzystywane są narzędzia analityczne, takie jak Google Analytics oraz SE rank.
+            <strong>- Analytical cookies:</strong> Used to collect anonymous information about how the Service is used, 
+            allowing us to improve its performance and optimize content. Our website uses analytical tools such as 
+            Google Analytics and SE rank.
           </li>
           <li>
-            <strong>- Cookies funkcjonalne:</strong> Zapewniają lepsze dostosowanie strony do preferencji
-            użytkownika, np. poprzez zapamiętywanie ustawień językowych czy regionalnych.
+            <strong>- Functional cookies:</strong> Ensure better adaptation of the site to the user’s preferences, 
+            for example by remembering language or regional settings.
           </li>
           <li>
-            <strong>Cookies reklamowe:</strong> Umożliwiają wyświetlanie reklam dopasowanych do
-            zainteresowań użytkownika oraz mierzenie skuteczności prowadzonych kampanii marketingowych.
+            <strong>- Advertising cookies:</strong> Allow displaying advertisements tailored to the user’s interests 
+            and measuring the effectiveness of marketing campaigns.
           </li>
         </ul>
 
-        <h2>IV. Dane osobowe</h2>
+        <h2>IV. Personal Data</h2>
         <ol>
           <li>
-            Administratorem danych osobowych pozyskiwanych za pośrednictwem serwisu jest Operator serwisu.
+            The administrator of personal data collected via the Service is the Service Operator.
           </li>
           <li>
-            Kontakt z administratorem w sprawach związanych z ochroną danych osobowych jest możliwy
-            pod adresem e-mail: [__], z dopiskiem „Ochrona danych osobowych”.
+            You can contact the administrator regarding data protection matters at the email address: [__], 
+            with the note “Personal Data Protection.”
           </li>
           <li>
-            Zgodnie z przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia
-            27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych
-            i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (Dz. Urz. UE L 119 z 04.05.2016 r.,
-            str. 1) (dalej jako: „RODO”) dane osobowe użytkowników serwisu są przetwarzane na podstawie
-            art. 6 ust. 1 lit. a) RODO w celu udzielenia odpowiedzi na zapytania przesyłane za pośrednictwem
-            formularza kontaktowego – do czasu zakończenia komunikacji lub cofnięcia wyrażonej zgody.
+            In accordance with the provisions of Regulation (EU) 2016/679 of the European Parliament and of the Council 
+            of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on 
+            the free movement of such data, and repealing Directive 95/46/EC (OJ EU L 119, 04.05.2016, p. 1) (hereinafter 
+            referred to as "GDPR"), the personal data of users of the Service is processed on the basis of 
+            Article 6(1)(a) GDPR for the purpose of responding to inquiries sent via the contact form – until the communication 
+            is concluded or until the consent given is withdrawn.
           </li>
           <li>
-            Użytkownikom serwisu w związku z przetwarzaniem ich danych osobowych przysługują, w zakresie
-            wynikającym z RODO, następujące prawa:
+            Service users have the following rights in relation to the processing of their personal data, 
+            to the extent provided by the GDPR:
             <ul>
-              <li>prawo dostępu do treści swoich danych;</li>
-              <li>prawo do cofnięcia wyrażonej zgody, bez wpływu na zgodność z prawem przetwarzania
-                dokonanego na podstawie wyrażonej zgody przed jej cofnięciem;
+              <li>the right to access their personal data;</li>
+              <li>the right to withdraw consent at any time, without affecting the lawfulness of processing 
+                carried out on the basis of consent before its withdrawal;
               </li>
-              <li>prawo do żądania ograniczenia przetwarzania;</li>
-              <li>prawo do sprostowania danych;</li>
-              <li>prawo do usunięcia danych (tzw. „prawo do bycia zapomnianym”);</li>
-              <li>prawo do przenoszenia danych.</li>
+              <li>the right to request restriction of processing;</li>
+              <li>the right to have data rectified;</li>
+              <li>the right to have data erased (the “right to be forgotten”);</li>
+              <li>the right to data portability.</li>
             </ul>
           </li>
           <li>
-            Użytkownikom serwisu przysługuje również prawo do wniesienia sprzeciwu wobec przetwarzania
-            dokonywanego na podstawie art. 6 ust. 1 lit. f RODO (jeżeli dotyczy).
+            Users of the Service also have the right to object to processing carried out on the basis of Article 6(1)(f) GDPR (if applicable).
           </li>
           <li>
-            Użytkownik serwisu ma także prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych
-            w przypadku uznania, że przetwarzanie ich danych osobowych przez Operatora serwisu narusza przepisy RODO,
-            ustawy z dnia 10 maja 2018r. o ochronie danych osobowych (Dz. U. z 2018 r., poz. 1000 z późniejszymi
-            zmianami) oraz wszelkich innych regulacji krajowych służących stosowaniu RODO.
+            A user of the Service also has the right to lodge a complaint with the President of the Personal Data Protection Office 
+            if they believe that the processing of their personal data by the Service Operator violates the provisions of the GDPR, 
+            the Polish Act of May 10, 2018 on the protection of personal data (Journal of Laws of 2018, item 1000 as amended), 
+            and any other national regulations serving to implement the GDPR.
           </li>
           <li>
-            Dane osobowe użytkowników serwisu nie będą przetwarzane na zasadach zautomatyzowanego
-            podejmowania decyzji, w tym profilowania.
+            The personal data of users of the Service will not be processed in a manner involving automated decision-making, 
+            including profiling.
           </li>
           <li>
-            Odbiorcą danych osobowych mogą być inne podmioty współdziałające z Administratorem przy
-            realizacji celów przetwarzania określonych w ust. 3 powyżej, w tym w szczególności:
+            Recipients of personal data may include other entities cooperating with the Administrator in achieving the 
+            processing purposes specified in item 3 above, in particular:
             <ul>
-              <li>podmioty świadczące na rzecz Operatora serwisu usługi prawne;</li>
-              <li>podmioty uprawnione do przetwarzania danych na podstawie obowiązujących przepisów
-                prawa (w szczególności sądy i organy państwowe);
-              </li>
+              <li>entities providing legal services for the Service Operator;</li>
+              <li>entities authorized to process data under applicable law (in particular courts and state authorities);</li>
               <li>
-                podmioty świadczące na rzecz Operatora serwisu inne usługi, w tym m.in.:
+                entities providing other services to the Service Operator, including:
                 <ul>
-                  <li>informatyczne,</li>
-                  <li>audytorskie i kontrolne,</li>
-                  <li>niszczenia dokumentów.</li>
+                  <li>IT services,</li>
+                  <li>audit and control services,</li>
+                  <li>document destruction services.</li>
                 </ul>
               </li>
             </ul>
           </li>
           <li>
-            Dane osobowe nie będą przekazywane do państw trzecich (poza Unię Europejską lub
-            Europejski Obszar Gospodarczy) ani do organizacji międzynarodowych, jednak w razie
-            wystąpienia konieczności takiego przekazania zostanie ono dokonane zgodnie z przepisami
-            rozdziału V RODO.
+            Personal data will not be transferred to third countries (outside the European Union or the European Economic Area) 
+            or to international organizations. Should the need for such a transfer arise, it will be carried out 
+            in accordance with Chapter V of the GDPR.
           </li>
           <li>
-            Dane osobowe podawane są przez użytkownika serwisu dobrowolnie, ich podanie jednak
-            jest niezbędne do udzielenia odpowiedzi na pytania zadawane w formularzu kontaktowym.
+            Providing personal data by the user of the Service is voluntary, but it is necessary in order to provide 
+            responses to inquiries submitted via the contact form.
           </li>
         </ol>
       </div>

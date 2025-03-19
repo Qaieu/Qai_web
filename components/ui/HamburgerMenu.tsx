@@ -25,7 +25,7 @@ export default function HamburgerMenu() {
                         <Button className="text-black" href="#scrollBanner">MultiagentAI</Button>
                     </li>
                     <li>
-                        <Button className="text-black" href="#contact">Contact</Button>
+                        <Button className="text-black" href="#footer">Contact</Button>
                     </li>
                 </ul>
             </div>
