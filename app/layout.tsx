@@ -1,10 +1,10 @@
 import Footer from "@/components/section/Footer/Footer";
 import NavBar from "@/components/ui/navbar/NavBar";
+import { MenuProvider } from "@/context/MenuContext";
 import { GoogleAnalytics } from '@next/third-parties/google';
 import type { Metadata } from "next";
 import { Righteous } from "next/font/google";
 import "./globals.css";
-import { MenuProvider } from "@/context/MenuContext";
 
 const righteous = Righteous({
   variable: "--font-formula",
@@ -27,9 +27,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <meta name="google-site-verification" content="FGF2hcC9wgnCS4ziNfPB2cmseKTzgkPysAwNI-dzrf8" />
-      <body
-        className={`${righteous.variable} antialiased`}
-      >
+      <head>
+        <script
+          type="text/javascript"
+          dangerouslySetInnerHTML={{
+            __html: `(function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "qr2dd5e3zo");`,
+          }}
+        />
+      </head>
+      <body className={`${righteous.variable} antialiased`}>
         <MenuProvider>
           <NavBar />
           {children}
