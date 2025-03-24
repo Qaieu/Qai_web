@@ -19,7 +19,7 @@ export default function PercelBox() {
                             <h2 className=" text-7xl">Questions</h2>
                         </div>
                     </div>
-                    <div className="flex items-center justify-center z-50 relative w-[200px] md:w-[420px] mx-auto">
+                    <div className="flex items-center justify-center z-50 relative w-[200px] md:w-[350px] mx-auto">
                         {/* <Image src="/assets/img/logo.svg" alt="" width={420} height={420} /> */}
                         <SvgLogo />
                     </div>
