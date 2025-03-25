@@ -24,8 +24,8 @@ export default function PercelBox() {
                         <SvgLogo />
                     </div>
                 </div>
-                <div className="left md:w-3/4 flex gap-8 md:gap-0 flex-row  justify-center">
-                    <div className="w-full flex flex-col md:flex-row gap-8 justify-center items-center">
+                <div className="left md:w-3/4 flex gap-8 md:gap-0 flex-row   justify-center">
+                    <div className="w-full flex flex-col md:flex-row gap-8  justify-center items-center">
                         <div className="md:w-1/2">
                             <Accordion type="single" collapsible>
                                 <AccordionItem value="item-1">
