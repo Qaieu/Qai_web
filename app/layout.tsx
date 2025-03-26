@@ -5,6 +5,7 @@ import { GoogleAnalytics } from '@next/third-parties/google';
 import type { Metadata } from "next";
 import { Righteous } from "next/font/google";
 import "./globals.css";
+import CookieBanner from "@/components/ui/CookieBanner";
 
 const righteous = Righteous({
   variable: "--font-formula",
@@ -44,6 +45,7 @@ export default function RootLayout({
           <NavBar />
           {children}
           <Footer />
+          <CookieBanner/>
         </MenuProvider>
       </body>
       <GoogleAnalytics gaId="GTM-KN4ZDTBK" />
