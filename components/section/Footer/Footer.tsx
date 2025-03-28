@@ -14,14 +14,14 @@ export default function Footer() {
                                 </Link>
 
                             </div>
-                            <div className=" flex flex-col">
+                            <div className=" flex flex-col items-end">
                                 <Link href={"tel:+48799220330"} className="flex gap-2">
                                     <p>Tel: +48 799 220 330</p>
                                 </Link>
                                 <Link href={"mailto:hello@qai.eus"} className="flex gap-2">
                                     <p>E-mail: hello@qai.eus</p>
                                 </Link>
-                                <p className="">ul. Kajki 10-12, 10-547 Olsztyn</p>
+                                <p className="">ul.Mikołaja Kajki 10-12, 10-547 Olsztyn</p>
 
                             </div>
                         </div>
