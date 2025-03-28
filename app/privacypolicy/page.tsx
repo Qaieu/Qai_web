@@ -9,7 +9,7 @@ export default function page() {
         <ol>
           <li>
             The operator of the <a href="https://qai.eu">https://qai.eu</a> website is qAi Simple Joint-Stock Company, 
-            with its registered office at ul. Żurawia 71, 15-540 Białystok, entered into the Register of Entrepreneurs 
+            with its registered office at ul. Kajki 10-12, 10-547 Olsztyn, entered into the Register of Entrepreneurs 
             under KRS no. 0001067239, NIP: 9662184593, REGON: 52683914900000. You can contact the company by email at: 
             <a href="mailto:hello@qai.eu">hello@qai.eu</a> or by phone at +48 799 220 330 (hereinafter referred to as “Service Operator”).
           </li>

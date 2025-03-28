@@ -1,11 +1,11 @@
 import Footer from "@/components/section/Footer/Footer";
+import CookieBanner from "@/components/ui/CookieBanner";
 import NavBar from "@/components/ui/navbar/NavBar";
 import { MenuProvider } from "@/context/MenuContext";
-import { GoogleAnalytics } from '@next/third-parties/google';
 import type { Metadata } from "next";
 import { Righteous } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
-import CookieBanner from "@/components/ui/CookieBanner";
 
 const righteous = Righteous({
   variable: "--font-formula",
@@ -27,8 +27,9 @@ export default function RootLayout({
 
   return (
     <html lang="en">
-      <meta name="google-site-verification" content="FGF2hcC9wgnCS4ziNfPB2cmseKTzgkPysAwNI-dzrf8" />
+
       <head>
+        <meta name="google-site-verification" content="FGF2hcC9wgnCS4ziNfPB2cmseKTzgkPysAwNI-dzrf8" />
         <script
           type="text/javascript"
           dangerouslySetInnerHTML={{
@@ -39,16 +40,35 @@ export default function RootLayout({
         })(window, document, "clarity", "script", "qr2dd5e3zo");`,
           }}
         />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-C01Y8STP02"
+          strategy="afterInteractive"
+        />
+        
+        <Script
+          id="gtag-init"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-C01Y8STP02');
+            `,
+          }}
+        />
+
+
       </head>
       <body className={`${righteous.variable} antialiased`}>
         <MenuProvider>
           <NavBar />
           {children}
           <Footer />
-          <CookieBanner/>
+          <CookieBanner />
         </MenuProvider>
       </body>
-      <GoogleAnalytics gaId="GTM-KN4ZDTBK" />
+
     </html>
   );
 }
