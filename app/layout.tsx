@@ -7,6 +7,7 @@ import { Righteous } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 
+
 const righteous = Righteous({
   variable: "--font-formula",
   subsets: ["latin"],
@@ -40,23 +41,7 @@ export default function RootLayout({
         })(window, document, "clarity", "script", "qr2dd5e3zo");`,
           }}
         />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-C01Y8STP02"
-          strategy="afterInteractive"
-        />
-        
-        <Script
-          id="gtag-init"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-C01Y8STP02');
-            `,
-          }}
-        />
+       
 
 
       </head>

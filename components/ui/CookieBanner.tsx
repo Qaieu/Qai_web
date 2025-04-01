@@ -9,7 +9,9 @@ export default function CookieBanner() {
     useEffect(() => {
         const consent = localStorage.getItem("cookie-consent");
         if (!consent) {
-            setOpen(true);
+            setTimeout(() => {
+                setOpen(true);
+            }, 3000)
         } else if (consent === "accepted") {
             loadScripts();
         }
@@ -29,7 +31,7 @@ export default function CookieBanner() {
 
     const loadScripts = () => {
         const ga = document.createElement('script');
-        ga.src = 'https://www.googletagmanager.com/gtag/js?id=GTM-KN4ZDTBK'; // <- podmień na swój
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-C01Y8STP02';
         ga.async = true;
         document.head.appendChild(ga);
 
@@ -38,11 +40,11 @@ export default function CookieBanner() {
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'GTM-KN4ZDTBK');
+          gtag('config', 'G-C01Y8STP02');
         `;
         document.head.appendChild(gaInit);
-
     };
+
 
     if (!open) return null;
 
