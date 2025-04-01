@@ -16,7 +16,7 @@ const righteous = Righteous({
 
 
 export const metadata: Metadata = {
-  title: "QAi",
+  title: "Home | QAi",
   description: "Q-AI delivers cutting-edge multi-agent AI solutions for cybersecurity, logistics, and enterprise automation. Our AI-driven platforms optimize processes, enhance threat detection, and support dynamic decision-making in real-time environments. We offer on-premise and cloud-based AI integrations, helping organizations scale efficiently while ensuring data security and compliance. Join us in revolutionizing how businesses leverage AI to improve security, efficiency, and innovation.",
 };
 
@@ -41,9 +41,6 @@ export default function RootLayout({
         })(window, document, "clarity", "script", "qr2dd5e3zo");`,
           }}
         />
-       
-
-
       </head>
       <body className={`${righteous.variable} antialiased`}>
         <MenuProvider>

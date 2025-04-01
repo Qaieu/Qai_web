@@ -61,34 +61,34 @@ export default function ScrollBanner() {
                 </div>
                 <div className="flex flex-col gap-2">
                     <div className="flex gap-2 scroll-image justify-center ">
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/1.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/2.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/3.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/3.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/2.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/6.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/7.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/8.svg" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/1.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/2.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/3.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/3.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/2.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/6.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/7.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/8.webp" alt="bg" width={300} height={300} />
                     </div>
                     <div className="flex gap-2 justify-center scroll-image1 ">
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/1.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/2.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/3.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/12.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/11.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/9.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/17.png" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/9.svg" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/1.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/2.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/3.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/12.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/11.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/9.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/17.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/9.webp" alt="bg" width={300} height={300} />
                     </div>
                     <div className="flex gap-2 justify-center scroll-image2 ">
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/9.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/9.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/9.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/5.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/15.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/14.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/16.svg" alt="bg" width={300} height={300} />
-                        <Image className="rounded-lg object-cover" src="/assets/img/banner/12.svg" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/9.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/9.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/9.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/5.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/15.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/14.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/16.webp" alt="bg" width={300} height={300} />
+                        <Image className="rounded-lg object-cover" src="/assets/img/banner/konwert/12.webp" alt="bg" width={300} height={300} />
                     </div>
 
                 </div>

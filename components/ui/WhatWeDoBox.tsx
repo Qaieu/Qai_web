@@ -48,7 +48,7 @@ export default function WhatWeDoBox({ video, title, classShadow, titleClass, typ
 
     return (
         <div ref={ref} onMouseEnter={handleVideoPlay} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} style={{ transform: transformStyle, transition: 'transform 0.2s ease-out' }} className="flex relative rounded-lg overflow-hidden h-full">
-            <video ref={videoRef} loop muted className="w-full h-full object-cover" >
+            <video preload="metadata" ref={videoRef} loop muted className="w-full h-full object-cover" >
                 <source src={`/assets/video/${video}`} type="video/mp4" />
             </video>
             <div className={`absolute z-20 ${titleClass}`}>
