@@ -21,7 +21,7 @@ export default function Footer() {
                                 <Link href={"mailto:hello@qai.eus"} className="flex gap-2">
                                     <p>E-mail: hello@qai.eus</p>
                                 </Link>
-                                <p className="">ul.Mikołaja Kajki 10-12, 10-547 Olsztyn</p>
+                                <p className="">ul.Michała Kajki 10/12, 10-547 Olsztyn</p>
 
                             </div>
                         </div>

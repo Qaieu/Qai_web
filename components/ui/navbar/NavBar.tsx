@@ -86,22 +86,22 @@ export default function NavBar() {
                     <div className="items_Left md:flex hidden">
                         <ul className="flex  gap-6 text-md  ">
                             <li>
-                                <Button href="#whatwedo">What we do</Button>
+                                <Button href="/#whatwedo">What we do</Button>
                             </li>
                             
                             <li>
-                                <Button href="#neuralhub">NeuralHub</Button>
+                                <Button href="/#neuralhub">NeuralHub</Button>
 
                             </li>
                             <li>
-                                <Button href="#scrollBanner">MultiagentAI</Button>
+                                <Button href="/#scrollBanner">MultiagentAI</Button>
                             </li>
                         </ul>
                     </div>
                     <div className="items_right md:flex hidden justify-center items-center ">
                         <ul>
                             <li>
-                                <Button href={"#footer"}>Contact us</Button>
+                                <Button href={"/#footer"}>Contact us</Button>
                             </li>
                         </ul>
                     </div>

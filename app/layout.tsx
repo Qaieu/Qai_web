@@ -4,20 +4,18 @@ import NavBar from "@/components/ui/navbar/NavBar";
 import { MenuProvider } from "@/context/MenuContext";
 import type { Metadata } from "next";
 import { Righteous } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
-
 
 const righteous = Righteous({
   variable: "--font-formula",
   subsets: ["latin"],
-  weight: ["400"]
+  weight: ["400"],
 });
 
-
 export const metadata: Metadata = {
-  title: "Home | QAi",
-  description: "Q-AI delivers cutting-edge multi-agent AI solutions for cybersecurity, logistics, and enterprise automation. Our AI-driven platforms optimize processes, enhance threat detection, and support dynamic decision-making in real-time environments. We offer on-premise and cloud-based AI integrations, helping organizations scale efficiently while ensuring data security and compliance. Join us in revolutionizing how businesses leverage AI to improve security, efficiency, and innovation.",
+  title: "QAi",
+  description:
+    "Q-AI delivers cutting-edge multi-agent AI solutions for cybersecurity, logistics, and enterprise automation. Our AI-driven platforms optimize processes, enhance threat detection, and support dynamic decision-making in real-time environments. We offer on-premise and cloud-based AI integrations, helping organizations scale efficiently while ensuring data security and compliance. Join us in revolutionizing how businesses leverage AI to improve security, efficiency, and innovation.",
 };
 
 export default function RootLayout({
@@ -25,12 +23,13 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-
   return (
     <html lang="en">
-
       <head>
-        <meta name="google-site-verification" content="FGF2hcC9wgnCS4ziNfPB2cmseKTzgkPysAwNI-dzrf8" />
+        <meta
+          name="google-site-verification"
+          content="FGF2hcC9wgnCS4ziNfPB2cmseKTzgkPysAwNI-dzrf8"
+        />
         <script
           type="text/javascript"
           dangerouslySetInnerHTML={{
@@ -50,7 +49,6 @@ export default function RootLayout({
           <CookieBanner />
         </MenuProvider>
       </body>
-
     </html>
   );
 }

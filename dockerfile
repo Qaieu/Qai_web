@@ -4,7 +4,7 @@ WORKDIR /app
 
 RUN dnf -y update && \
     dnf -y install dnf-plugins-core && \
-    dnf -y module enable nodejs:18 && \
+    dnf -y module enable nodejs:20 && \
     dnf -y install nodejs npm && \
     dnf clean all
 
@@ -13,7 +13,6 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm install
 
-
 COPY . .
 RUN npm run build
 
@@ -21,7 +20,7 @@ FROM rockylinux/rockylinux:9-ubi-init  AS runner
 
 RUN dnf -y update && \
     dnf -y install dnf-plugins-core && \
-    dnf -y module enable nodejs:18 && \
+    dnf -y module enable nodejs:20 && \
     dnf -y install nodejs && \
     dnf clean all
 
@@ -38,7 +37,7 @@ RUN npm install --production
 
 COPY --from=builder /app/.next ./.next
 COPY --from=builder /app/public ./public
-COPY --from=builder /app/next.config.ts ./
+COPY --from=builder /app/next.config.js ./
 
 RUN mkdir -p /home/nodeuser/.npm /home/nodeuser/.cache && \
     chown -R nodeuser:nodegroup /app /home/nodeuser/.npm /home/nodeuser/.cache
